@@ -1,0 +1,10 @@
+{
+  "name": "SPACE EXPLORER",
+  "short_name": "SPACE EXPLORER",
+  "description": "EXPLORE BEYOND THE UNIVERSE. By RAZA STUDIOS — Raza Ansari.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
